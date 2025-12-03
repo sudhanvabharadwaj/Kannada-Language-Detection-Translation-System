@@ -1,0 +1,15 @@
+fastapi==0.95.2
+uvicorn==0.23.1
+transformers>=4.30.0
+sentencepiece
+torch==2.7.1+cu118
+torchvision==0.22.1+cu118
+torchaudio==2.7.1+cu118
+langdetect>=1.0.9
+pydantic>=1.10
+streamlit
+requests
+indic_transliteration
+huggingface-hub
+python-dotenv
+aksharamukha
